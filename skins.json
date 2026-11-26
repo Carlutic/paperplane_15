@@ -11,8 +11,7 @@
   "directory": "chars/char0",
   "image": "Covers/char0.png",
   "pmx": "柚叶泳装_by_mei.pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 191139,
@@ -26,8 +25,7 @@
   "directory": "chars/Evelyn",
   "image": "Covers/Evelyn.png",
   "pmx": "伊芙琳ver1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 191140,
@@ -41,8 +39,7 @@
   "directory": "chars/Evelyn",
   "image": "Covers/Evelyn.png",
   "pmx": "伊芙琳ver1.1.pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 191141,
@@ -56,8 +53,7 @@
   "directory": "chars/char3",
   "image": "Covers/char3.png",
   "pmx": "Kasia‌_Rhapsody_Wedding(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 191142,
@@ -71,8 +67,7 @@
   "directory": "chars/char31",
   "image": "Covers/char31.png",
   "pmx": "Nerida-Original Skin(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 191143,
@@ -86,8 +81,7 @@
   "directory": "chars/char4",
   "image": "Covers/char4.png",
   "pmx": "奈莉德_游閑心舒(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 191144,
@@ -101,8 +95,7 @@
   "directory": "chars/char6",
   "image": "Covers/char6.png",
   "pmx": "QiongXian_OL(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 191145,
@@ -116,8 +109,7 @@
   "directory": "chars/char7",
   "image": "Covers/char7.png",
   "pmx": "安喀希雅_縁音回響_大(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 191146,
@@ -131,8 +123,7 @@
   "directory": "chars/char11",
   "image": "Covers/char11.png",
   "pmx": "胧嫣-瑞狐.pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 191147,
@@ -146,7 +137,6 @@
   "directory": "chars/char12",
   "image": "Covers/char12.png",
   "pmx": "‌LongYan - Ruihu‌_Dress(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  }
 ]
