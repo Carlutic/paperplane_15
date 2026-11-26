@@ -11,8 +11,7 @@
   "directory": "chars/char0",
   "image": "Covers/char0.png",
   "pmx": "柚叶泳装_by_mei simplified edit.pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 190146,
@@ -26,8 +25,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "BuBu(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 190147,
@@ -41,8 +39,7 @@
   "directory": "chars/char2",
   "image": "Covers/char2.png",
   "pmx": "Keyshia Dawnwing swimunit(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 190148,
@@ -56,8 +53,7 @@
   "directory": "chars/char31",
   "image": "Covers/char31.png",
   "pmx": "Nerida-Morning Sovereign(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 190149,
@@ -71,8 +67,7 @@
   "directory": "chars/char41",
   "image": "Covers/char41.png",
   "pmx": "Nita(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 190150,
@@ -86,8 +81,7 @@
   "directory": "chars/char5",
   "image": "Covers/char5.png",
   "pmx": "姬辰星-琼弦 欣描红妆R.pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 190151,
@@ -101,8 +95,7 @@
   "directory": "chars/char61",
   "image": "Covers/char61.png",
   "pmx": "Ancasira_Qipao(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 190152,
@@ -116,8 +109,7 @@
   "directory": "chars/char71",
   "image": "Covers/char71.png",
   "pmx": "恩雅-羽蜕-浅憩之处(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 190153,
@@ -131,8 +123,7 @@
   "directory": "chars/char8",
   "image": "Covers/char8.png",
   "pmx": "Cherno-Enigma Tidal Whispers(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 190154,
@@ -146,8 +137,7 @@
   "directory": "chars/char9",
   "image": "Covers/char9.png",
   "pmx": "米讚-星彩 暗空瑰影(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 190155,
@@ -161,8 +151,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "Nightglow_Daybreak Promise(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 190156,
@@ -176,8 +165,7 @@
   "directory": "chars/char11",
   "image": "Covers/char11.png",
   "pmx": "‌LongYan - Ruihu‌_Dress(R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  },
  {
   "id": 190157,
@@ -191,7 +179,6 @@
   "directory": "chars/char121",
   "image": "Covers/char121.png",
   "pmx": "Morrigan Riptide swimunit (R).pmx",
-  "base": "https://carlutic.github.io/paperplane_15/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_15/"
  }
 ]
